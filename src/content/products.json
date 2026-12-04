@@ -4061,11 +4061,11 @@
     "id": "p-e9egil",
     "code": "PC-001",
     "slug": "urbannest-single-metal-frame-pg-cot",
-    "name": "UrbanNest Single Metal Frame PG Cot",
+    "name": "Maanran Single Metal Frame PG Cot",
     "brand": "MAANRAN",
     "category": "pg-cots",
-    "shortDescription": "A modern single PG cot featuring a sleek black metal frame, elegant wooden-finish headboard and footboard, and a clean white sleeping platform. Designed for durability and a stylish, space-efficient accommodation setup.",
-    "description": "The UrbanNest Single Metal Frame PG Cot combines a sturdy metal structure with attractive wooden-finish panels to create a contemporary and functional sleeping solution. Its elevated frame, smooth platform surface and matching headboard and footboard make it ideal for PG rooms, hostels, rental accommodations and guest rooms.",
+    "shortDescription": "A modern single PG cot featuring a sleek black metal frame, elegant wooden-finish headboard and footboard, and a clean white sleeping wooden platform. Designed for durability and a stylish, space-efficient accommodation setup.",
+    "description": "The Maanran Single Metal Frame PG Cot combines a sturdy metal structure with attractive wooden-finish panels to create a contemporary and functional sleeping solution. Its elevated frame, smooth plb  wooden platform surface and matching headboard and footboard make it ideal for PG rooms, hostels, rental accommodations and guest rooms.",
     "images": [
       "/maanran/products/urbannest-single-metal-frame-pg-cot_hhj8irpvQS.webp"
     ],
@@ -4073,9 +4073,10 @@
       "Product Type": "Single PG Cot ",
       "Frame Material": "Metal ",
       "Frame Finish": "Black Finish",
-      "Platform Design": "Flat White Platform",
-      "Headboard & Footboard": "Wooden-Finish Panels",
-      "Usage": "PG, Hostel & Rental Accommodation"
+      "Platform Design": "Wooden plb  White Platform",
+      "Headboard & Footboard": "Wooden-Finish Panels custamized colours avilabilty ",
+      "Usage": "PG, Hostel & Rental Accommodation",
+      "Size": "6X3"
     },
     "featured": true,
     "order": 148,
@@ -4085,11 +4086,11 @@
     "id": "p-6svt8x",
     "code": "PC-002",
     "slug": "urbanlink-single-upholstered-pg-cot",
-    "name": "UrbanNest Single Upholstered PG Cot",
+    "name": "UrbanNest Single PG Cot",
     "brand": "MAANRAN",
     "category": "pg-cots",
-    "shortDescription": "A stylish single PG cot featuring a sturdy black metal frame, wooden-finish headboard and footboard, and an attached dual-section tan upholstered mattress. Designed for comfortable and practical PG accommodation.",
-    "description": "The UrbanLink Single Upholstered PG Cot combines a durable metal structure with elegant wooden-finish panels for a modern appearance. Its attached mattress arrangement, cushioned surface and space-efficient design make it suitable for PG rooms, hostels and rental accommodations.",
+    "shortDescription": "A stylish single PG cot featuring a sturdy black metal frame, wooden-finish headboard and white plb wooden footboard, and an attached dual-section tan upholstered mattress. Designed for comfortable and practical PG accommodation.",
+    "description": "The Urban Nest Single Upholstered PG Cot combines a durable metal structure with elegant wooden-finish panels for a modern appearance. Its attached mattress arrangement, cushioned surface and space-efficient design make it suitable for PG rooms, hostels and rental accommodations.",
     "images": [
       "/maanran/products/urbanlink-single-upholstered-pg-cot_jI1403bED.webp"
     ],
@@ -4099,7 +4100,8 @@
       "Frame Finish": "Black Finish ",
       "Headboard & Footboard": "Wooden-Finish Panels",
       "Mattress Design": "Attached Dual-Section Mattress",
-      "Upholstery Colour": "Tan / Beige "
+      "Upholstery Colour": "Tan / Beige ",
+      "Size": "6x2.9ft"
     },
     "featured": true,
     "order": 149,
@@ -4112,8 +4114,8 @@
     "name": "AquaComfort Single Metal Platform PG Cot",
     "brand": "MAANRAN",
     "category": "pg-cots",
-    "shortDescription": "A modern single PG cot featuring a sturdy black metal platform frame and a comfortable upholstered mattress in an attractive aqua-blue finish. Designed for practical, comfortable and space-efficient accommodation.",
-    "description": "The AquaComfort Single Metal Platform PG Cot offers a simple yet contemporary design with a durable metal base and a comfortable cushioned sleeping surface. Its minimal structure and attractive blue upholstery make it an excellent choice for PG rooms, hostels, student accommodations and rental spaces.",
+    "shortDescription": "A modern single PG cot featuring a sturdy black metal platform frame and a comfortable mattress in an attractive aqua-blue finish. Designed for practical, comfortable and space-efficient accommodation.",
+    "description": "The AquaComfort Single Metal Platform PG Cot offers a simple yet contemporary design with a durable metal base and a comfortable cushioned sleeping surface. Its minimal structure and attractive  make it an excellent choice for PG rooms, hostels, student accommodations and rental spaces.",
     "images": [
       "/maanran/products/aquacomfort-single-metal-platform-pg-cot_EPuP8zjsY.webp"
     ],
@@ -4122,8 +4124,7 @@
       "Frame Material": "Metal ",
       "Frame Finish": "Black Finish",
       "Bed Design": " Low-Profile Platform ",
-      "Mattress Upholstery": "Fabric Upholstery",
-      "Upholstery Colour": "Aqua Blue "
+      "Size": "6x3"
     },
     "featured": true,
     "order": 150,
@@ -4147,7 +4148,8 @@
       "Platform Design": "Flat Metal Platform ",
       "Headboard": "Wooden-Finish Panel",
       "Frame Finish": "Grey Powder-Coated Finish",
-      "Usage": "PG, Hostel & Rental Accommodation"
+      "Usage": "PG, Hostel & Rental Accommodation",
+      "Size": "6x3"
     },
     "featured": true,
     "order": 151,
@@ -4171,7 +4173,8 @@
       "Frame Finish": "Grey Finish ",
       "Platform Design": "Flat Metal Platform",
       "Headboard & Footboard": "Wooden-Finish Panels",
-      "Usage": "PG, Hostel & Rental Accommodation"
+      "Usage": "PG, Hostel & Rental Accommodation",
+      "Size": "6x3"
     },
     "featured": true,
     "order": 152,
@@ -4181,11 +4184,11 @@
     "id": "p-pkmd6c",
     "code": "PC-006",
     "slug": "royaledge-single-metal-cot-with-mattress",
-    "name": "RoyalEdge Single Metal Cot with Mattress",
+    "name": "RoyalEdge Dual Metal Cot with Mattress",
     "brand": "MAANRAN",
     "category": "pg-cots",
-    "shortDescription": "A premium single metal cot featuring a sturdy grey-finished frame, elegant dark marble-finish headboard and footboard panels, and a comfortable mattress. Designed to provide durability, comfort and a sophisticated appearance for PG accommodations.",
-    "description": "The RoyalEdge Single Metal Cot combines a durable metal structure with stylish dark marble-finish panels for a modern and elegant look. Complete with a matching headboard, footboard and mattress, it offers a practical and comfortable sleeping solution for PG rooms, hostels, student accommodations and rental spaces.",
+    "shortDescription": "A premium Dual metal cot featuring a sturdy grey-finished frame, elegant dark marble-finish headboard and footboard  white plb panels, and a comfortable mattress. Designed to provide durability, comfort and a sophisticated appearance for PG accommodations.",
+    "description": "The RoyalEdge Dual Metal Cot combines a durable metal structure with stylish dark marble-finish panels for a modern and elegant look. Complete with a matching headboard, Plb wooden footboard and mattress, it offers a practical and comfortable sleeping solution for PG rooms, hostels, student accommodations and rental spaces.",
     "images": [
       "/maanran/products/royaledge-single-metal-cot-with-mattress_UABrUbNuB.jpeg"
     ],
@@ -4194,8 +4197,9 @@
       "Frame Material": "Metal",
       "Frame Finish": "Grey Finish ",
       "Headboard Design": "Dark Marble-Finish Panel ",
-      "Footboard Design": " Dark Marble-Finish Panel ",
-      "Mattress": "Included"
+      "Footboard Design": "White Plb Wooden Panel",
+      "Mattress": "Included",
+      "Size": "6x5"
     },
     "featured": true,
     "order": 153,
@@ -4205,11 +4209,11 @@
     "id": "p-hu4cho",
     "code": "PC-007",
     "slug": "freshline-single-metal-cot-with-mattress",
-    "name": "FreshLine Single Metal Cot with Mattress",
+    "name": "Maanran FreshLime Single Metal Cot with Mattress",
     "brand": "MAANRAN",
     "category": "pg-cots",
-    "shortDescription": "A contemporary single metal cot featuring a sturdy grey frame, vibrant green headboard panel and a comfortable mattress with a white top and navy-blue sides. Designed for practical, comfortable and space-efficient PG accommodation.",
-    "description": "The FreshLine Single Metal Cot combines a durable metal frame with a refreshing green headboard accent for a modern and attractive appearance. Complete with a comfortable mattress featuring a white sleeping surface and navy-blue fabric sides, it is an ideal choice for PG rooms, hostels, student accommodations and rental spaces.",
+    "shortDescription": "A contemporary single metal cot featuring a sturdy grey frame, vibrant green headboard panel and a comfortable mattress with a white top plb wooden surface . Designed for practical, comfortable and space-efficient PG accommodation.",
+    "description": "The FreshLine Single Metal Cot combines a durable metal frame with a refreshing green headboard accent for a modern and attractive appearance. Complete with a comfortable mattress featuring a white plb Wooden sleeping surface  it is an ideal choice for PG rooms, hostels, student accommodations and rental spaces.",
     "images": [
       "/maanran/products/freshline-single-metal-cot-with-mattress-full-view_1VyLa1Ehq.webp",
       "/maanran/products/freshline-single-metal-cot-with-mattress_-lyCUouwg9.webp"
@@ -4220,7 +4224,8 @@
       "Frame Finish": "Grey Finish",
       "Headboard Design": "Green Accent Panel",
       "Mattress Top Colour": " White  ",
-      "Mattress Side Colour": "Navy Blue"
+      "Mattress Side Colour": "Navy Blue",
+      "Size": "6x3"
     },
     "featured": true,
     "order": 154,
@@ -4230,21 +4235,22 @@
     "id": "p-ihegsq",
     "code": "PC-008",
     "slug": "comfortrest-single-metal-cot-with-cushioned-headrest",
-    "name": "ComfortRest Single Metal Cot with Cushioned Headrest",
+    "name": "ComfortRest Dual Metal Cot with Cushioned Headrest",
     "brand": "MAANRAN",
     "category": "pg-cots",
-    "shortDescription": "A modern single metal cot featuring a sturdy grey-finished frame, elegant wooden-finish footboard and a premium brown upholstered headrest cushion. Designed to provide enhanced comfort, durability and a stylish appearance for PG accommodations.",
-    "description": "The ComfortRest Single Metal Cot combines a durable metal structure with a spacious sleeping platform and an elegant upholstered headrest cushion for added back support and relaxation. Its attractive brown cushioned headrest, wooden-finish footboard and contemporary grey frame make it ideal for PG rooms, hostels and rental accommodations.",
+    "shortDescription": "A modern Dual metal cot featuring a sturdy grey-finished frame, elegant  plb wooden-finish footboard and a premium brown upholstered headrest cushion. Designed to provide enhanced comfort, durability and a stylish appearance for PG accommodations.",
+    "description": "The ComfortRest Single Metal Cot combines a durable metal structure with a spacious  plb wooden sleeping platform and an elegant upholstered headrest cushion for added back support and relaxation. Its attractive brown cushioned headrest, wooden-finish footboard and contemporary grey frame make it ideal for PG rooms, hostels and rental accommodations.",
     "images": [
       "/maanran/products/comfortrest-single-metal-cot-with-cushioned-headrest_nK_m-19dC.webp"
     ],
     "specs": {
-      "Product Type": "Single Metal Cot",
+      "Product Type": "Dual  Metal Cot",
       "Frame Material": "Metal",
       "Frame Finish": "Grey Finish",
       "Headrest": "Brown Upholstered Cushion",
-      "Footboard Design": " Wooden-Finish Panel  ",
-      "Sleeping Platform": " Flat Platform Design "
+      "Footboard Design": " Plb  Wooden-Finish Panel  ",
+      "Sleeping Platform": " Flat Platform Design ",
+      "Size": "6x6"
     },
     "featured": true,
     "order": 155,
@@ -4268,7 +4274,8 @@
       "Frame Colour": "Dark Grey ",
       "Platform Design": "Flat Metal Platform",
       "Headboard Design": "Open Rectangular Frame",
-      "Footboard Design": "Open Rectangular Frame"
+      "Footboard Design": "Open Rectangular Frame",
+      "Size": "6x2.6ft"
     },
     "featured": true,
     "order": 156,
@@ -7762,7 +7769,7 @@
     "brand": "MAANRAN",
     "category": "pg-cots",
     "shortDescription": "A sturdy single metal cot featuring a grey-finished frame with fitted wooden panels and a floral-patterned mattress. Designed for comfortable, durable and practical PG accommodation.",
-    "description": "The FloraFrame Single Metal Cot combines a strong metal structure with fitted wooden panels for added design appeal and a neat finish. Paired with a floral-patterned mattress, it offers a practical and comfortable sleeping solution for PG rooms, hostels and rental accommodations.",
+    "description": "The FloraFrame Single Metal Cot combines a strong metal structure with fitted wooden panels ,  white plb wooden surface for added design appeal and a neat finish. Paired with a floral-patterned mattress, it offers a practical and comfortable sleeping solution for PG rooms, hostels and rental accommodations.",
     "images": [
       "/maanran/products/floraframe-single-metal-cot-with-mattress_jm5TtmT3S.webp"
     ],
@@ -7771,8 +7778,9 @@
       "Frame Material": "Metal with Fitted Wooden Panels",
       "Frame Finish": "Grey Finish",
       "Cot Design": "Rectangular Metal Frame",
-      "Mattress Design": "Floral Printed",
-      "Usage": "PG, Hostel & Rental Accommodation"
+      "Mattress Design": "fabric matirial  with cover",
+      "Usage": "PG, Hostel & Rental Accommodation",
+      "size": "6x3"
     },
     "featured": true,
     "order": 298,
@@ -7796,7 +7804,8 @@
       "Frame Finish": "Black Finish",
       "Headrest": "Cushioned Grey Leatherette",
       "Mattress": "Included",
-      "Design": "Single Cot with Padded Headrest"
+      "Design": "Single Cot with Padded Headrest",
+      "Size": "6x3"
     },
     "featured": true,
     "order": 299,
@@ -7820,7 +7829,8 @@
       "Colour": "Grey",
       "Design": "Modern Platform Style",
       "Headboard": "Integrated Panel Headboard",
-      "Suitable For": "PGs, Hostels & Residential Rooms"
+      "Suitable For": "PGs, Hostels & Residential Rooms",
+      "Size": "6x3"
     },
     "featured": true,
     "order": 300,
@@ -7844,7 +7854,8 @@
       "Frame Finish": "Black Finish",
       "Headboard": "Wooden-Finish Panel",
       "Footboard": "Wooden-Finish Panel",
-      "Mattress": "Included"
+      "Mattress": "Included",
+      "Size": "6x3"
     },
     "featured": true,
     "order": 301,
@@ -7870,7 +7881,8 @@
       "Finish": "Brown & Cream Finish",
       "Storage Type": "Built-in Under-Bed Storage",
       "Lifting Mechanism": "Hydraulic Lift-Up Mechanism",
-      "Storage Access": "Top-Lifting Platform"
+      "Storage Access": "Top-Lifting Platform",
+      "Size": "6x3"
     },
     "featured": true,
     "order": 302,
