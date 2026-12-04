@@ -7854,7 +7854,8 @@
       "Frame Finish": "Black Finish",
       "Headboard": "Wooden-Finish Panel",
       "Footboard": "Wooden-Finish Panel",
-      "Mattress": "Included"
+      "Mattress": "Included",
+      "Size": "6x3"
     },
     "featured": true,
     "order": 301,
